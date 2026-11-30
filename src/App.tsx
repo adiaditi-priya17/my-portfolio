@@ -1,3 +1,4 @@
+//App component is the central place where major application states and sections are coordinated.
 import { lazy, Suspense, useCallback, useEffect, useState, type ReactNode } from 'react';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import { viewerProfiles, type ProfileId, type Project, type SectionId } from './data/portfolio';
@@ -25,7 +26,7 @@ const PlayIntro = lazy(() => import('./components/PlayIntro'));
 const ProjectModal = lazy(() => import('./components/ProjectModal'));
 const ResumeModal = lazy(() => import('./components/ResumeModal'));
 
-type Stage = 'opening' | 'profiles' | 'home';
+type Stage = 'opening' | 'profiles' | 'home'; //stage variable is restricted to exactly three possible string values.
 
 const STORAGE_KEY = 'aditi-portfolio-profile';
 
