@@ -1,8 +1,3 @@
-/**
- * Central portfolio data — generated from Aditi Priya's resume.
- * Every fact on the site comes from this file. Update it here and the whole site follows.
- */
-
 export type Palette = { from: string; via: string; to: string; accent: string };
 
 export const profile = {
@@ -10,7 +5,6 @@ export const profile = {
   displayName: 'Aditi Priya',
   firstName: 'ADITI',
   seriesTag: 'THE SERIES',
-  /** Fictional studio card shown at the very start of the opening sequence. */
   originalLabel: 'AN ADITI ORIGINAL',
   role: 'Full-Stack Developer',
   tagline: ['Full-Stack Developer', 'Java & JavaScript', 'Blockchain'],
@@ -73,7 +67,6 @@ export type Project = {
   build: string[];
   features: string[];
   metrics: Metric[];
-  /** Omit when the repository isn't public — the GitHub button is hidden instead of linking to a 404. */
   github?: string;
   live?: string;
   palette: Palette;
